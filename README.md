@@ -1,192 +1,106 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aakash%20N&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Python%20Full%20Stack%20%2B%20AI%20Engineer%20%7C%20Building%20Intelligent%20Applications&descAlignY=62&descSize=16" width="100%"/>
+# 👋 Hi, I'm Aakash N!
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Aakash+%F0%9F%91%8B;Python+Full+Stack+%2B+AI+Engineer;LangChain+%7C+OpenAI+%7C+Anthropic+%7C+RAG;Building+the+future+with+LLMs+%F0%9F%A4%96" alt="Typing SVG"/>
-</div>
+<p align="center">
+  <b>Python Developer | AI Engineer | Generative AI Enthusiast</b><br/>
+  Building backend applications and AI-powered solutions using Python, FastAPI, LLMs and RAG.
+</p>
 
-<br/>
-
----
-
-## 🧠 About Me
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class Aakash:
-    name        = "Aakash N"
-    location    = "Chennai, Tamil Nadu, India"
-    degree      = "MCA @ SRM University (2024–2026)"
-    
-    stack = [
-        "Python", "FastAPI", "Flask",
-        "React.js", "TypeScript",
-        "LangChain", "OpenAI API", "Anthropic API",
-        "Docker", "PostgreSQL"
-    ]
-    
-    currently_learning = [
-        "Advanced RAG Techniques",
-        "Agentic AI Workflows",
-        "Cloud Deployment (AWS / GCP)"
-    ]
-    
-    fun_fact = "I reduced hallucinations by ~60% before my morning coffee ☕"
-    
-    def motto(self):
-        return "Ship fast. Learn faster. Build things that matter. 🚀"
-```
-
-<br clear="right"/>
+<p align="center">
+  <a href="https://github.com/AAKASHzyzz"><img src="https://img.shields.io/badge/GitHub-AAKASHzyzz-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/aakashzyzz/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aakashzyzz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### 🚀 What I am up to
 
-**Languages**
+- 🐍 Developing backend applications using Python and FastAPI.
+- 🤖 Exploring Generative AI, Large Language Models and AI Agents.
+- 🔍 Building Retrieval-Augmented Generation (RAG) applications.
+- 🗄️ Working with PostgreSQL, pgvector and vector search.
+- ⚡ Learning to build scalable REST APIs and production-ready applications.
+- 🌱 Improving my problem-solving skills through LeetCode.
+- 🔭 Featured project: [AI Document Q&A – RAG Application](https://ai-document-qa-rag-mocha.vercel.app/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### 🎓 Education
 
-**AI / LLM**
+| Degree | Institution | Period |
+| :--- | :--- | :--- |
+| MCA – Generative Artificial Intelligence | SRM University, Chennai | 2024–2026 |
+| BCA | Dr. M.G.R. University, Chennai | 2021–2024 |
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic_Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-70A5FD?style=flat-square&logo=databricks&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-BF91F3?style=flat-square&logo=openai&logoColor=white)
+### 💻 I code in
 
-**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### 🤖 AI & Backend Technologies
 
-**Backend & APIs**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,react,docker" />
+</p>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-38BDAE?style=flat-square&logo=api&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-70A5FD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
+</p>
 
-**Databases**
+### 🛠️ Tools I use
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logo=databricks&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,pycharm,postman,linux" />
+</p>
 
-**DevOps & Tools**
+### 🚀 Featured Project
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+**AI Document Q&A – Retrieval-Augmented Generation**
 
----
+An AI-powered application that allows users to upload documents and ask questions based on their content.
 
-## 📊 GitHub Stats
+- Supports PDF, DOCX, TXT and Markdown files.
+- Uses LangChain and Google Gemini for AI-powered responses.
+- Uses PostgreSQL and pgvector for vector similarity search.
+- Retrieves relevant document context before generating answers.
+- Provides source citations with answers.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AAKASHzyzz&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats"/>
-</div>
+<p>
+  <a href="https://ai-document-qa-rag-mocha.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Visit_App-2EA043?style=for-the-badge" /></a>
+  <a href="https://github.com/aakash-zyzz/ai-document-qa-rag"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" /></a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AAKASHzyzz&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-</div>
+### 📊 GitHub and LeetCode Stats
 
----
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=AAKASHzyzz&show_icons=true&hide=issues&theme=dark&title_color=2EA043&icon_color=2EA043&text_color=ffffff&bg_color=0d1117&border_color=238636" />
+  <a href="https://leetcode.com/u/aakashzyzz/">
+    <img height="170" src="https://leetcard.jacoblin.cool/aakashzyzz?ext=contest&theme=dark" />
+  </a>
+</p>
 
-## 🔥 Streak Stats
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AAKASHzyzz&theme=dark&background=0d1117&ring=2EA043&fire=2EA043&currStreakLabel=2EA043&hide_border=true" width="70%" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AAKASHzyzz&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
-</div>
+### 🟩 GitHub Contribution Activity
 
----
+<p align="center">
+  <img src="https://ghchart.rshah.org/2ea043/AAKASHzyzz" alt="Aakash's GitHub Contribution Graph" width="100%" />
+</p>
 
-## 📈 Activity Graph
+### 🤝 Let's Connect
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AAKASHzyzz&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/aakashzyzz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/AAKASHzyzz"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/aakashzyzz/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:aakashoffi1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AAKASHzyzz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
-</div>
-
----
-
-## 💼 Featured Projects
-
-<div align="center">
-
-| 🚀 Project | 🛠️ Stack | ✨ Highlights |
-|:---|:---|:---|
-| [**RAG-Based Document Q&A Chatbot**](https://github.com/AAKASHzyzz) | Python · LangChain · OpenAI API · ChromaDB · Streamlit · Docker | Reduced hallucinations by **~60%** vs baseline · Semantic search over multi-doc uploads · Containerized with Docker for reproducible deployment |
-| [**AI-Powered Resume Screener**](https://github.com/AAKASHzyzz) | Python · FastAPI · React · Anthropic Claude API · PostgreSQL | Handles **500+ resumes** in batch · Cut manual screening time by **70%** · Drag-and-drop UI with live scoring dashboard |
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-| 🎓 Degree | 🏫 Institution | 📅 Year |
-|:---|:---|:---|
-| Master of Computer Applications (MCA) | SRM University, Chennai | 2024 – 2026 |
-| Bachelor of Computer Applications (BCA) | Dr. M.G.R University, Chennai | 2021 – 2024 |
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-```
-🤖 Agentic AI         →  Multi-agent workflows, AutoGen, CrewAI
-☁️  Cloud Platforms    →  AWS (EC2, S3, Lambda), GCP Vertex AI
-🧱 Advanced RAG       →  Hybrid search, re-ranking, GraphRAG
-⚡ LLM Optimization   →  Fine-tuning, PEFT, LoRA, quantization
-🔐 LLMOps            →  LangSmith, Weights & Biases, prompt versioning
-```
-
----
-
-## 🧩 LeetCode Stats
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/aakashzyzz?theme=dark&font=Fira+Code&ext=heatmap&border=0&radius=10" alt="LeetCode Stats with Heatmap"/>
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakashzyzz/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AAKASHzyzz)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/aakashzyzz/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aakashoffi1@gmail.com)
-
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AAKASHzyzz&color=70a5fd&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
-
+<p align="center">
+  <i>"Build. Learn. Experiment. Repeat."</i>
+</p>
